@@ -1,5 +1,5 @@
-const CACHE = 'quest-v3';
-const CORE = ['./', 'todo.html', 'manifest.json', 'quest-logo.png', 'quest-logo-dark.png', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'quest-v4';
+const CORE = ['./', 'todo.html', 'manifest.json', 'quest-logo.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(

@@ -164,9 +164,6 @@
     .top-right { justify-self: end; position: relative; }
 
     .brand-logo { display: block; height: 28px; width: auto; }
-    .logo-dark { display: none; }
-    :root[data-theme="dark"] .logo-light { display: none; }
-    :root[data-theme="dark"] .logo-dark { display: block; }
 
     .pill-btn {
       height: 38px;
@@ -784,8 +781,7 @@
         </button>
       </div>
 
-      <img class="brand-logo logo-light" src="quest-logo.png" alt="Quest" width="99" height="28" decoding="async" />
-      <img class="brand-logo logo-dark" src="quest-logo-dark.png" alt="Quest" width="99" height="28" decoding="async" />
+      <img class="brand-logo" src="quest-logo.png" alt="Quest" width="99" height="28" decoding="async" />
 
       <div class="top-right">
         <button class="pill-btn theme-btn" id="theme-btn" aria-label="Switch to dark mode" title="Switch to dark mode">
